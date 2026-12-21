@@ -70,5 +70,13 @@
         "batch": 6,
         "expiry": "2026-12-24",
         "note": ""
+    },
+    {
+        "name": "Hassan Raza",
+        "mid": "3B49-39F7-97A7-E2A0",
+        "days": 2,
+        "batch": 6,
+        "expiry": "2026-12-23",
+        "note": ""
     }
 ]
